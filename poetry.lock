@@ -1343,14 +1343,14 @@ files = [
 
 [[package]]
 name = "qrcode"
-version = "8.2"
+version = "8.3.1"
 description = "QR Code image generator"
 optional = false
-python-versions = "<4.0,>=3.9"
+python-versions = ">=3.10"
 groups = ["main", "build"]
 files = [
-    {file = "qrcode-8.2-py3-none-any.whl", hash = "sha256:16e64e0716c14960108e85d853062c9e8bba5ca8252c0b4d0231b9df4060ff4f"},
-    {file = "qrcode-8.2.tar.gz", hash = "sha256:35c3f2a4172b33136ab9f6b3ef1c00260dd2f66f858f24d88418a015f446506c"},
+    {file = "qrcode-8.3.1-py3-none-any.whl", hash = "sha256:2676ce398e63997f1b56398940dd7371188de4953c6443f42f4d039f17a0f905"},
+    {file = "qrcode-8.3.1.tar.gz", hash = "sha256:1cfeaea9b4412af65ed8a9975473e892d00e6e2fee81fa1ba2d4c6e75a103760"},
 ]
 
 [package.dependencies]
@@ -1723,4 +1723,4 @@ watchmedo = ["PyYAML (>=3.10)"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.14,<4.0"
-content-hash = "f5f4662dd7ec6254b5be05f35fa33510618cdb140d9a235dd8cd00a915471d5f"
+content-hash = "d1b14aa28a193a3dbb8de2e8aacd5eb4d819e67325b653ad2ec6b8f7d4f30c72"
